@@ -6,6 +6,8 @@
 
 ---
 
+**18-second visual walkthrough of all 4 gates running:** [Watch on X (@anbulang)](https://x.com/anbulang/status/2133936145042186309)
+
 ## Why I Built This
 
 While building an autonomous 1080p@30fps procedural math film (**24,870 frames, 13m49s, 64 parallel render chunks**), we hit a brutal silent failure: our first build verified on-screen numbers using the **same** code path that rendered them (`1 - 2^(1-s)` real-part bug), shipping HUD values that were off by **2x–5x** without a single warning.
